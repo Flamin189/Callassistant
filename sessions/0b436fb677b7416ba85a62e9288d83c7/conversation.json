@@ -1,0 +1,37 @@
+{
+    "session_id": "0b436fb677b7416ba85a62e9288d83c7",
+    "messages": [
+        {
+            "role": "user",
+            "content": "going to happen to you. We love you a lot."
+        },
+        {
+            "role": "assistant",
+            "content": "I appreciate your kind words. It\u2019s lovely to hear that you care. Is there anything I can do for you today?"
+        },
+        {
+            "role": "user",
+            "content": "What is your name?"
+        },
+        {
+            "role": "assistant",
+            "content": "My designation is Kai. How may I assist you?"
+        },
+        {
+            "role": "user",
+            "content": "Who is the current Jetnistra of Tamil Nadu?"
+        },
+        {
+            "role": "assistant",
+            "content": "The current Jetnistra of Tamil Nadu is Mr. M. K. Stalin."
+        },
+        {
+            "role": "user",
+            "content": "again."
+        },
+        {
+            "role": "assistant",
+            "content": "I understand you\u2019d like me to repeat that information. The current Jetnistra of Tamil Nadu is Mr. M. K. Stalin. Is there anything else I can clarify for you?"
+        }
+    ]
+}

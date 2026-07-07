@@ -1,0 +1,21 @@
+{
+    "session_id": "0ccbfc9e765943709cc13018256056e3",
+    "messages": [
+        {
+            "role": "user",
+            "content": "Hi."
+        },
+        {
+            "role": "assistant",
+            "content": "Hello there! How can I help you today?"
+        },
+        {
+            "role": "user",
+            "content": "What is your name?"
+        },
+        {
+            "role": "assistant",
+            "content": "My designation is Lexi. Is there anything else I can clarify for you?"
+        }
+    ]
+}

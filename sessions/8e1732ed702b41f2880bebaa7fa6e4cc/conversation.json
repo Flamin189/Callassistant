@@ -1,0 +1,33 @@
+{
+    "session_id": "8e1732ed702b41f2880bebaa7fa6e4cc",
+    "messages": [
+        {
+            "role": "user",
+            "content": "Thank you.  Thank you."
+        },
+        {
+            "role": "assistant",
+            "content": "You're welcome! Let me know if there's anything else I can help with."
+        },
+        {
+            "role": "user",
+            "content": "Thank you very much."
+        },
+        {
+            "role": "assistant",
+            "content": "You're welcome! If you need any more assistance or have any questions, feel free to ask."
+        },
+        {
+            "role": "user",
+            "content": "What is your name?"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello! My name is Qwen. How can I assist you today?"
+        },
+        {
+            "role": "user",
+            "content": "I'm late for the next video."
+        }
+    ]
+}

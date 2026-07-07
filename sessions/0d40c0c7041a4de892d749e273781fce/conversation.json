@@ -1,0 +1,13 @@
+{
+    "session_id": "0d40c0c7041a4de892d749e273781fce",
+    "messages": [
+        {
+            "role": "user",
+            "content": "Hey, hi  How are you?"
+        },
+        {
+            "role": "assistant",
+            "content": "Hi there! I'm just a chatbot, so I don't have feelings, but I'm here and ready to help! How can I assist you today? \ud83d\ude0a"
+        }
+    ]
+}
